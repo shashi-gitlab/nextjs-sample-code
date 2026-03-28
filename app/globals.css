@@ -4,7 +4,7 @@
 
 @custom-variant dark (&:is(.dark *));
 
-/* @theme inline {
+@theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
   --font-sans: var(--font-sans);
@@ -115,7 +115,7 @@
   --sidebar-accent-foreground: oklch(0.985 0 0);
   --sidebar-border: oklch(1 0 0 / 10%);
   --sidebar-ring: oklch(0.556 0 0);
-} */
+}
 
 @layer base {
   * {
@@ -126,5 +126,8 @@
   }
   html {
     @apply font-sans;
+  }
+  .hoverEffect{
+    @apply transition-transform duration-300 ease-in-out;
   }
 }
